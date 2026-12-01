@@ -1,12 +1,10 @@
 <div align="center">
   <h1>Hakkımda</h1>
-  <p>Merhabalar Ben Enes Emre, 21 Yaşındayım ve üniversite öğrencisiyim. 2020 yılından 2023 yılına kadar Discord üzerinden bot geliştiriyordum ve CS:GO için plugin (eklenti) yazıyordum. Ayrıca mobil programcılığa da ilgim var, yeni projeler yakında sizlerle.</p>
+  <p>Merhabalar Ben Enes Emre, 21 Yaşındayım ve üniversite öğrencisiyim. 2020 yılından 2023 yılına kadar Discord üzerinden bot geliştiriyordum ve CS:GO için plugin (eklenti) yazıyordum. Aktif olarak Roblox'a oyun, nitelikli website ve mobil uygulama geliştirmekteyim.</p>
   <br>
-  <img src="https://github-readme-stats.vercel.app/api?username=enesemre0&theme=midnight-purple&show_icons=true&hide_border=false&count_private=true" width="%100" height="150px">
-  <br>
-  <img src ="https://github-readme-streak-stats.herokuapp.com/?user=enesemre0&theme=midnight-purple&hide_border=false" width="%100" height="150px">
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=enesemre0&theme=midnight-purple&show_icons=true&hide_border=false&layout=compact" width="%100" height="100%">
+  <img src="https://github-stats-extended.vercel.app/api?username=enesemre0&hide_title=true&show_icons=true&include_all_commits=true&theme=nord&border_radius=25&hide_border=true" width="%100" height="150px">
+  <img src ="https://github-readme-streak-stats.herokuapp.com?user=enesemre0&theme=nord&hide_border=true&border_radius=25" width="%100" height="150px">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=enesemre0&layout=compact&langs_count=6&hide_values=true&theme=nord&border_radius=25&hide_border=true" width="%100" height="150px">
   <br><br>
   <h1>İletişim</h1>
   <a href="https://instagram.com/eenesemre0" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"></a>
